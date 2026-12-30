@@ -44,7 +44,7 @@ jobs:
 
       # Step 7: Upload the generated Markdown report as an artifact
       - name: Upload Markdown report
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: model-report
           path: model_report.md
@@ -52,6 +52,3 @@ jobs:
       # Step 8: Print completion message
       - name: Completion message
         run: echo "MODELO TERMINADO"
-
-
-
