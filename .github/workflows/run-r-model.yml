@@ -28,7 +28,7 @@ jobs:
 
       - name: Install R dependencies
         run: |
-          Rscript -e 'pkgs <- readLines("r_requirements.txt"); install.packages(pkgs, repos="https://cran.rstudio.com")'
+          Rscript -e 'options(repos = c(CRAN = "https://packagemanager.posit.co/cran/2024-01-01")); pkgs <- readLines("r_requirements.txt"); install.packages(pkgs)'
 
       - name: Run R model script
         run: |
