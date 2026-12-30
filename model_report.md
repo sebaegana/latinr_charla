@@ -1,3 +1,5 @@
+> **Data notice / Aviso sobre los datos:** This report uses fictional demonstration data only. It does not contain real customer records or real survey responses. / Este informe usa datos ficticios de demostración; no contiene registros de clientes ni respuestas de encuestas reales.
+
 Model Performance Report
 ================
 
